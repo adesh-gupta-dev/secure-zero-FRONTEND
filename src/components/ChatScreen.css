@@ -1,7 +1,7 @@
 .chat-screen {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  height: 100dvh;
   background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #16213e 100%);
   position: relative;
   overflow: hidden;
